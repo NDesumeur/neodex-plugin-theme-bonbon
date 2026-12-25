@@ -1,7 +1,7 @@
 {
   "id": "neodex.themebonbon",
   "name": "Thème Bonbons",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "NDesumeur",
   "icon": "icon.png",
   "neobase": ">=4.1.0",
@@ -30,7 +30,9 @@
       "light": "#7ef5d2",
       "third": "#ffe066",
       "lift": 2.8,
-      "about": "Une confiserie : rayures de sucre d’orge, coins tout ronds, couleurs acidulées, tuiles qui rebondissent."
+      "about": "Une confiserie : rayures de sucre d’orge, coins tout ronds, couleurs acidulées, tuiles qui rebondissent.",
+      "css": "bonbon.css",
+      "taskbar": "bonbon-barre.css"
     }
   ]
 }

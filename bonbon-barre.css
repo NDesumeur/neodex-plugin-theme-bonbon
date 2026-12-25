@@ -1,0 +1,4 @@
+/* le dessin du thème, sorti de NeoDex (styles.css) en 3.6.1 */
+[data-style=bonbon] body{--barF:rgb(var(--d19))}
+[data-style=bonbon] body::before{height:5px;background:repeating-linear-gradient(-45deg,var(--magenta) 0 10px,#fff 10px 20px);box-shadow:none}
+[data-style=bonbon] #start{border-radius:16px}
